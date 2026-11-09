@@ -1,0 +1,44 @@
+{
+  "name": "@deepseek-ai/dsh-compaction-basic",
+  "version": "0.2.1-rc.5-local.1",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "description": "Same-name local alias that loads dsh-compaction-engine into the @deepseek-ai/dsh-compaction-basic slot.",
+  "files": [
+    "index.js"
+  ],
+  "license": "MIT",
+  "author": "anne43983959",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anne43983959/dsh-compaction-basic-alias.git"
+  },
+  "homepage": "https://github.com/anne43983959/dsh-compaction-basic-alias#readme",
+  "bugs": {
+    "url": "https://github.com/anne43983959/dsh-compaction-basic-alias/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "compaction",
+    "alias"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.1-rc.5 <0.2.3-0",
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.5 <0.2.3-0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  }
+}
