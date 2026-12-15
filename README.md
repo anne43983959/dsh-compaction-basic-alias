@@ -1,5 +1,7 @@
 # dsh-compaction-basic-alias
 
+> **当前版本 0.2.1-rc.5-local.1｜历史兼容 shim，030 不使用**：仅用于 0.2.x 线，把 `dsh-compaction-engine` 以 `@deepseek-ai/dsh-compaction-basic` 同名槽位加载到 022/rc5 及更早的 0.2.x profile；030（0.3.0-rc.2）由 `dsh-compaction-engine-030` 覆盖 preset，不安装本包。已知边界：只做别名转发、不包含引擎逻辑；必须与 0.2.x 引擎配套；不在 0.3.x 兼容范围。
+
 > Local same-name shim for **@deepseek-ai/dsh-compaction-basic**.
 > Package version **0.2.1-rc.5-local.1**. Private; distributed from the cloned repository.
 > Repository: https://github.com/anne43983959/dsh-compaction-basic-alias · License: MIT
